@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1734673407 source:c:\penyewaanruangan tugas besar std\penyewaanruangan\main.cpp
+	"PenyewaanRuangan.h"
+	<iostream>
+
+1734658147 c:\penyewaanruangan tugas besar std\penyewaanruangan\penyewaanruangan.h
+	<string>
+	<iostream>
+
+1734674047 source:c:\penyewaanruangan tugas besar std\penyewaanruangan\penyewaanruangan.cpp
+	"PenyewaanRuangan.h"
+
